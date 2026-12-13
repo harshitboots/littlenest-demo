@@ -1,0 +1,2550 @@
+{
+ "reportSpecification": {
+  "reportType": "VENDOR_SALES_REPORT",
+  "marketplaceIds": [
+   "A1PA6795UKMFR9"
+  ],
+  "dataStartTime": "2026-05-01",
+  "reportOptions": {
+   "reportPeriod": "WEEK",
+   "distributorView": "MANUFACTURING"
+  }
+ },
+ "salesAggregate": [
+  {
+   "startDate": "2026-05"
+  }
+ ],
+ "salesByAsin": [
+  {
+   "asin": "B0353K2D55",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 10,
+   "orderedRevenue": {
+    "amount": 106.59,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 9
+  },
+  {
+   "asin": "B0FW1D38DA",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 7,
+   "orderedRevenue": {
+    "amount": 238.17,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 7
+  },
+  {
+   "asin": "B07D8G8KDQ",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 4,
+   "orderedRevenue": {
+    "amount": 21.06,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 4
+  },
+  {
+   "asin": "B0FEL6356H",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 48,
+   "orderedRevenue": {
+    "amount": 517.8,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 48
+  },
+  {
+   "asin": "B05JRWNA4G",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 35,
+   "orderedRevenue": {
+    "amount": 823.5,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 33
+  },
+  {
+   "asin": "B0874FSHPB",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 66,
+   "orderedRevenue": {
+    "amount": 539.77,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 65
+  },
+  {
+   "asin": "B0DBDX2QCN",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 46,
+   "orderedRevenue": {
+    "amount": 549.5,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 46
+  },
+  {
+   "asin": "B09T95A0ZU",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 42,
+   "orderedRevenue": {
+    "amount": 503.69,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 41
+  },
+  {
+   "asin": "B0J7R5UB94",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 20,
+   "orderedRevenue": {
+    "amount": 183.22,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 18
+  },
+  {
+   "asin": "B054LB58CS",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 18,
+   "orderedRevenue": {
+    "amount": 139.21,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 18
+  },
+  {
+   "asin": "B0TG75LXWF",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 28,
+   "orderedRevenue": {
+    "amount": 339.39,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 28
+  },
+  {
+   "asin": "B09MY2Y18G",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 41,
+   "orderedRevenue": {
+    "amount": 1430.47,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 39
+  },
+  {
+   "asin": "B0N9K2RQ89",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 10,
+   "orderedRevenue": {
+    "amount": 69.97,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 10
+  },
+  {
+   "asin": "B00GXJS64D",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 37,
+   "orderedRevenue": {
+    "amount": 236.8,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 35
+  },
+  {
+   "asin": "B0AFEYVHZ2",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 34,
+   "orderedRevenue": {
+    "amount": 1190.62,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 33
+  },
+  {
+   "asin": "B0QAC66U4V",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 7,
+   "orderedRevenue": {
+    "amount": 967.98,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 5
+  },
+  {
+   "asin": "B0JD26PXF7",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 48,
+   "orderedRevenue": {
+    "amount": 494.77,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 46
+  },
+  {
+   "asin": "B0SJYA12DQ",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 29,
+   "orderedRevenue": {
+    "amount": 213.76,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 28
+  },
+  {
+   "asin": "B01U2UAMA7",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 36,
+   "orderedRevenue": {
+    "amount": 425.83,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 34
+  },
+  {
+   "asin": "B0UEHZ0CPU",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 30,
+   "orderedRevenue": {
+    "amount": 1237.98,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 28
+  },
+  {
+   "asin": "B0CXH65CJY",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 99,
+   "orderedRevenue": {
+    "amount": 785.33,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 99
+  },
+  {
+   "asin": "B0D24WE92M",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 21,
+   "orderedRevenue": {
+    "amount": 643.73,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 21
+  },
+  {
+   "asin": "B0YML40LLP",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 36,
+   "orderedRevenue": {
+    "amount": 314.22,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 36
+  },
+  {
+   "asin": "B0XM31YHGA",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 6,
+   "orderedRevenue": {
+    "amount": 40.93,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 6
+  },
+  {
+   "asin": "B0F8TBJ4R3",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 28,
+   "orderedRevenue": {
+    "amount": 211.63,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 26
+  },
+  {
+   "asin": "B0USQ0K44C",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 37,
+   "orderedRevenue": {
+    "amount": 891.34,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 36
+  },
+  {
+   "asin": "B0DQQR0Y9D",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 3,
+   "orderedRevenue": {
+    "amount": 139.56,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 1
+  },
+  {
+   "asin": "B0UWHHQAMZ",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 49,
+   "orderedRevenue": {
+    "amount": 1700.41,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 48
+  },
+  {
+   "asin": "B0Y7EDDUKW",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 22,
+   "orderedRevenue": {
+    "amount": 137.19,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 20
+  },
+  {
+   "asin": "B0LZ8P0CZX",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 25,
+   "orderedRevenue": {
+    "amount": 907.63,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 24
+  },
+  {
+   "asin": "B04U61SJJX",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 71,
+   "orderedRevenue": {
+    "amount": 2843.49,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 71
+  },
+  {
+   "asin": "B0NAM158Q1",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 6,
+   "orderedRevenue": {
+    "amount": 246.75,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 4
+  },
+  {
+   "asin": "B0A7U01YNC",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 29,
+   "orderedRevenue": {
+    "amount": 257.87,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 28
+  },
+  {
+   "asin": "B01N14JCAU",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 25,
+   "orderedRevenue": {
+    "amount": 869.31,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 24
+  },
+  {
+   "asin": "B0RHS63FCT",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 13,
+   "orderedRevenue": {
+    "amount": 85.18,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 13
+  },
+  {
+   "asin": "B0WYHE6JWX",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 13,
+   "orderedRevenue": {
+    "amount": 53.39,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 12
+  },
+  {
+   "asin": "B02TXKCKKL",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 14,
+   "orderedRevenue": {
+    "amount": 579.85,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 14
+  },
+  {
+   "asin": "B0YLL1CR99",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 37,
+   "orderedRevenue": {
+    "amount": 2252.38,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 35
+  },
+  {
+   "asin": "B0Y9W86W0T",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 62,
+   "orderedRevenue": {
+    "amount": 477.31,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 61
+  },
+  {
+   "asin": "B0C12ESUK5",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 51,
+   "orderedRevenue": {
+    "amount": 395.61,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 50
+  },
+  {
+   "asin": "B0H3M5ZKA8",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 3,
+   "orderedRevenue": {
+    "amount": 46.37,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 1
+  },
+  {
+   "asin": "B0QHQ6VZ52",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 9,
+   "orderedRevenue": {
+    "amount": 363.28,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 9
+  },
+  {
+   "asin": "B0AXERBNHM",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 32,
+   "orderedRevenue": {
+    "amount": 1181.23,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 30
+  },
+  {
+   "asin": "B00LWTPVJ0",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 75,
+   "orderedRevenue": {
+    "amount": 383.47,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 75
+  },
+  {
+   "asin": "B0QKA2XJ1U",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 32,
+   "orderedRevenue": {
+    "amount": 6640.36,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 31
+  },
+  {
+   "asin": "B0PM5JGRQK",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 41,
+   "orderedRevenue": {
+    "amount": 391.44,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 39
+  },
+  {
+   "asin": "B0H3RL3HAG",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 81,
+   "orderedRevenue": {
+    "amount": 497.54,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 81
+  },
+  {
+   "asin": "B0U0FL8VU1",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 94,
+   "orderedRevenue": {
+    "amount": 641.18,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 93
+  },
+  {
+   "asin": "B0QHU0GL9Y",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 48,
+   "orderedRevenue": {
+    "amount": 365.6,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 46
+  },
+  {
+   "asin": "B0QNTM43D8",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 20,
+   "orderedRevenue": {
+    "amount": 591.32,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 19
+  },
+  {
+   "asin": "B0HE7VS23G",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 19,
+   "orderedRevenue": {
+    "amount": 904.54,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 19
+  },
+  {
+   "asin": "B0C0S1ZXS2",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 5,
+   "orderedRevenue": {
+    "amount": 76.23,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 5
+  },
+  {
+   "asin": "B0LUAKQVYR",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 60,
+   "orderedRevenue": {
+    "amount": 468.94,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 58
+  },
+  {
+   "asin": "B0QTEHMWHH",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 29,
+   "orderedRevenue": {
+    "amount": 224.28,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 29
+  },
+  {
+   "asin": "B0BVT4F8CG",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 30,
+   "orderedRevenue": {
+    "amount": 208.84,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 28
+  },
+  {
+   "asin": "B05935A1M7",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 32,
+   "orderedRevenue": {
+    "amount": 335.46,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 31
+  },
+  {
+   "asin": "B0QVT7G0JP",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 35,
+   "orderedRevenue": {
+    "amount": 142.92,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 34
+  },
+  {
+   "asin": "B04ZW9YA3L",
+   "startDate": "2026-05-04",
+   "endDate": "2026-05-10",
+   "orderedUnits": 153,
+   "orderedRevenue": {
+    "amount": 952.33,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 152
+  },
+  {
+   "asin": "B0353K2D55",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 6,
+   "orderedRevenue": {
+    "amount": 63.95,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 4
+  },
+  {
+   "asin": "B0FW1D38DA",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 8,
+   "orderedRevenue": {
+    "amount": 272.19,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 8
+  },
+  {
+   "asin": "B07D8G8KDQ",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 3,
+   "orderedRevenue": {
+    "amount": 15.79,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 2
+  },
+  {
+   "asin": "B0FEL6356H",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 57,
+   "orderedRevenue": {
+    "amount": 614.88,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 56
+  },
+  {
+   "asin": "B05JRWNA4G",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 25,
+   "orderedRevenue": {
+    "amount": 588.22,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 25
+  },
+  {
+   "asin": "B0874FSHPB",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 53,
+   "orderedRevenue": {
+    "amount": 433.45,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 53
+  },
+  {
+   "asin": "B0DBDX2QCN",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 53,
+   "orderedRevenue": {
+    "amount": 633.12,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 53
+  },
+  {
+   "asin": "B09T95A0ZU",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 35,
+   "orderedRevenue": {
+    "amount": 419.74,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 34
+  },
+  {
+   "asin": "B0J7R5UB94",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 29,
+   "orderedRevenue": {
+    "amount": 265.67,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 27
+  },
+  {
+   "asin": "B054LB58CS",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 14,
+   "orderedRevenue": {
+    "amount": 108.27,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 14
+  },
+  {
+   "asin": "B0TG75LXWF",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 24,
+   "orderedRevenue": {
+    "amount": 290.91,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 24
+  },
+  {
+   "asin": "B09MY2Y18G",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 39,
+   "orderedRevenue": {
+    "amount": 1360.69,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 38
+  },
+  {
+   "asin": "B0N9K2RQ89",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 10,
+   "orderedRevenue": {
+    "amount": 69.97,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 8
+  },
+  {
+   "asin": "B00GXJS64D",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 45,
+   "orderedRevenue": {
+    "amount": 288.0,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 44
+  },
+  {
+   "asin": "B0AFEYVHZ2",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 25,
+   "orderedRevenue": {
+    "amount": 875.45,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 25
+  },
+  {
+   "asin": "B0QAC66U4V",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 9,
+   "orderedRevenue": {
+    "amount": 1244.54,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 7
+  },
+  {
+   "asin": "B0JD26PXF7",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 46,
+   "orderedRevenue": {
+    "amount": 474.15,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 44
+  },
+  {
+   "asin": "B0SJYA12DQ",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 38,
+   "orderedRevenue": {
+    "amount": 280.1,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 38
+  },
+  {
+   "asin": "B01U2UAMA7",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 35,
+   "orderedRevenue": {
+    "amount": 414.0,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 34
+  },
+  {
+   "asin": "B0UEHZ0CPU",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 22,
+   "orderedRevenue": {
+    "amount": 907.85,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 22
+  },
+  {
+   "asin": "B0CXH65CJY",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 108,
+   "orderedRevenue": {
+    "amount": 856.72,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 108
+  },
+  {
+   "asin": "B0D24WE92M",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 26,
+   "orderedRevenue": {
+    "amount": 797.0,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 24
+  },
+  {
+   "asin": "B0YML40LLP",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 30,
+   "orderedRevenue": {
+    "amount": 261.85,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 28
+  },
+  {
+   "asin": "B0XM31YHGA",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 11,
+   "orderedRevenue": {
+    "amount": 75.03,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 9
+  },
+  {
+   "asin": "B0F8TBJ4R3",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 30,
+   "orderedRevenue": {
+    "amount": 226.75,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 30
+  },
+  {
+   "asin": "B0USQ0K44C",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 39,
+   "orderedRevenue": {
+    "amount": 939.52,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 39
+  },
+  {
+   "asin": "B0DQQR0Y9D",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 5,
+   "orderedRevenue": {
+    "amount": 232.6,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 3
+  },
+  {
+   "asin": "B0UWHHQAMZ",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 51,
+   "orderedRevenue": {
+    "amount": 1769.81,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 49
+  },
+  {
+   "asin": "B0Y7EDDUKW",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 20,
+   "orderedRevenue": {
+    "amount": 124.72,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 18
+  },
+  {
+   "asin": "B0LZ8P0CZX",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 16,
+   "orderedRevenue": {
+    "amount": 580.88,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 15
+  },
+  {
+   "asin": "B04U61SJJX",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 70,
+   "orderedRevenue": {
+    "amount": 2803.44,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 69
+  },
+  {
+   "asin": "B0NAM158Q1",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 16,
+   "orderedRevenue": {
+    "amount": 658.01,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 15
+  },
+  {
+   "asin": "B0A7U01YNC",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 30,
+   "orderedRevenue": {
+    "amount": 266.76,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 28
+  },
+  {
+   "asin": "B01N14JCAU",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 19,
+   "orderedRevenue": {
+    "amount": 660.68,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 19
+  },
+  {
+   "asin": "B0RHS63FCT",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 14,
+   "orderedRevenue": {
+    "amount": 91.73,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 12
+  },
+  {
+   "asin": "B0WYHE6JWX",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 5,
+   "orderedRevenue": {
+    "amount": 20.53,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 3
+  },
+  {
+   "asin": "B02TXKCKKL",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 15,
+   "orderedRevenue": {
+    "amount": 621.27,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 14
+  },
+  {
+   "asin": "B0YLL1CR99",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 47,
+   "orderedRevenue": {
+    "amount": 2861.13,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 46
+  },
+  {
+   "asin": "B0Y9W86W0T",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 45,
+   "orderedRevenue": {
+    "amount": 346.44,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 44
+  },
+  {
+   "asin": "B0C12ESUK5",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 63,
+   "orderedRevenue": {
+    "amount": 488.7,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 61
+  },
+  {
+   "asin": "B0H3M5ZKA8",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 2,
+   "orderedRevenue": {
+    "amount": 30.91,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 1
+  },
+  {
+   "asin": "B0QHQ6VZ52",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 11,
+   "orderedRevenue": {
+    "amount": 444.01,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 11
+  },
+  {
+   "asin": "B0AXERBNHM",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 38,
+   "orderedRevenue": {
+    "amount": 1402.71,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 37
+  },
+  {
+   "asin": "B00LWTPVJ0",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 82,
+   "orderedRevenue": {
+    "amount": 419.26,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 81
+  },
+  {
+   "asin": "B0QKA2XJ1U",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 40,
+   "orderedRevenue": {
+    "amount": 8300.45,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 39
+  },
+  {
+   "asin": "B0PM5JGRQK",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 42,
+   "orderedRevenue": {
+    "amount": 400.98,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 40
+  },
+  {
+   "asin": "B0H3RL3HAG",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 104,
+   "orderedRevenue": {
+    "amount": 638.82,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 103
+  },
+  {
+   "asin": "B0U0FL8VU1",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 111,
+   "orderedRevenue": {
+    "amount": 757.14,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 109
+  },
+  {
+   "asin": "B0QHU0GL9Y",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 50,
+   "orderedRevenue": {
+    "amount": 380.83,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 48
+  },
+  {
+   "asin": "B0QNTM43D8",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 17,
+   "orderedRevenue": {
+    "amount": 502.62,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 17
+  },
+  {
+   "asin": "B0HE7VS23G",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 21,
+   "orderedRevenue": {
+    "amount": 999.75,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 19
+  },
+  {
+   "asin": "B0C0S1ZXS2",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 9,
+   "orderedRevenue": {
+    "amount": 137.21,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 7
+  },
+  {
+   "asin": "B0LUAKQVYR",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 61,
+   "orderedRevenue": {
+    "amount": 476.75,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 59
+  },
+  {
+   "asin": "B0QTEHMWHH",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 27,
+   "orderedRevenue": {
+    "amount": 208.81,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 27
+  },
+  {
+   "asin": "B0BVT4F8CG",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 22,
+   "orderedRevenue": {
+    "amount": 153.15,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 21
+  },
+  {
+   "asin": "B05935A1M7",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 43,
+   "orderedRevenue": {
+    "amount": 450.78,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 42
+  },
+  {
+   "asin": "B0QVT7G0JP",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 30,
+   "orderedRevenue": {
+    "amount": 122.5,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 28
+  },
+  {
+   "asin": "B04ZW9YA3L",
+   "startDate": "2026-05-11",
+   "endDate": "2026-05-17",
+   "orderedUnits": 149,
+   "orderedRevenue": {
+    "amount": 927.44,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 148
+  },
+  {
+   "asin": "B0353K2D55",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 10,
+   "orderedRevenue": {
+    "amount": 106.59,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 8
+  },
+  {
+   "asin": "B0FW1D38DA",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 6,
+   "orderedRevenue": {
+    "amount": 204.14,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 6
+  },
+  {
+   "asin": "B07D8G8KDQ",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 5,
+   "orderedRevenue": {
+    "amount": 26.32,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 5
+  },
+  {
+   "asin": "B0FEL6356H",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 56,
+   "orderedRevenue": {
+    "amount": 604.09,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 54
+  },
+  {
+   "asin": "B05JRWNA4G",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 31,
+   "orderedRevenue": {
+    "amount": 729.39,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 29
+  },
+  {
+   "asin": "B0874FSHPB",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 52,
+   "orderedRevenue": {
+    "amount": 425.27,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 51
+  },
+  {
+   "asin": "B0DBDX2QCN",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 48,
+   "orderedRevenue": {
+    "amount": 573.39,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 47
+  },
+  {
+   "asin": "B09T95A0ZU",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 49,
+   "orderedRevenue": {
+    "amount": 587.63,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 47
+  },
+  {
+   "asin": "B0J7R5UB94",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 23,
+   "orderedRevenue": {
+    "amount": 210.71,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 22
+  },
+  {
+   "asin": "B054LB58CS",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 25,
+   "orderedRevenue": {
+    "amount": 193.34,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 25
+  },
+  {
+   "asin": "B0TG75LXWF",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 32,
+   "orderedRevenue": {
+    "amount": 387.88,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 31
+  },
+  {
+   "asin": "B09MY2Y18G",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 51,
+   "orderedRevenue": {
+    "amount": 1779.36,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 49
+  },
+  {
+   "asin": "B0N9K2RQ89",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 5,
+   "orderedRevenue": {
+    "amount": 34.98,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 3
+  },
+  {
+   "asin": "B00GXJS64D",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 37,
+   "orderedRevenue": {
+    "amount": 236.8,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 37
+  },
+  {
+   "asin": "B0AFEYVHZ2",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 32,
+   "orderedRevenue": {
+    "amount": 1120.58,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 30
+  },
+  {
+   "asin": "B0QAC66U4V",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 9,
+   "orderedRevenue": {
+    "amount": 1244.54,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 9
+  },
+  {
+   "asin": "B0JD26PXF7",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 63,
+   "orderedRevenue": {
+    "amount": 649.39,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 61
+  },
+  {
+   "asin": "B0SJYA12DQ",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 34,
+   "orderedRevenue": {
+    "amount": 250.61,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 33
+  },
+  {
+   "asin": "B01U2UAMA7",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 34,
+   "orderedRevenue": {
+    "amount": 402.18,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 33
+  },
+  {
+   "asin": "B0UEHZ0CPU",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 21,
+   "orderedRevenue": {
+    "amount": 866.58,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 19
+  },
+  {
+   "asin": "B0CXH65CJY",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 84,
+   "orderedRevenue": {
+    "amount": 666.34,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 83
+  },
+  {
+   "asin": "B0D24WE92M",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 14,
+   "orderedRevenue": {
+    "amount": 429.16,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 14
+  },
+  {
+   "asin": "B0YML40LLP",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 42,
+   "orderedRevenue": {
+    "amount": 366.58,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 42
+  },
+  {
+   "asin": "B0XM31YHGA",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 7,
+   "orderedRevenue": {
+    "amount": 47.75,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 7
+  },
+  {
+   "asin": "B0F8TBJ4R3",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 32,
+   "orderedRevenue": {
+    "amount": 241.86,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 31
+  },
+  {
+   "asin": "B0USQ0K44C",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 31,
+   "orderedRevenue": {
+    "amount": 746.8,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 29
+  },
+  {
+   "asin": "B0DQQR0Y9D",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 7,
+   "orderedRevenue": {
+    "amount": 325.63,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 7
+  },
+  {
+   "asin": "B0UWHHQAMZ",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 45,
+   "orderedRevenue": {
+    "amount": 1561.6,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 43
+  },
+  {
+   "asin": "B0Y7EDDUKW",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 25,
+   "orderedRevenue": {
+    "amount": 155.9,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 24
+  },
+  {
+   "asin": "B0LZ8P0CZX",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 13,
+   "orderedRevenue": {
+    "amount": 471.97,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 13
+  },
+  {
+   "asin": "B04U61SJJX",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 68,
+   "orderedRevenue": {
+    "amount": 2723.34,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 66
+  },
+  {
+   "asin": "B0NAM158Q1",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 8,
+   "orderedRevenue": {
+    "amount": 329.0,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 8
+  },
+  {
+   "asin": "B0A7U01YNC",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 34,
+   "orderedRevenue": {
+    "amount": 302.33,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 33
+  },
+  {
+   "asin": "B01N14JCAU",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 24,
+   "orderedRevenue": {
+    "amount": 834.54,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 23
+  },
+  {
+   "asin": "B0RHS63FCT",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 22,
+   "orderedRevenue": {
+    "amount": 144.14,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 22
+  },
+  {
+   "asin": "B0WYHE6JWX",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 10,
+   "orderedRevenue": {
+    "amount": 41.07,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 8
+  },
+  {
+   "asin": "B02TXKCKKL",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 10,
+   "orderedRevenue": {
+    "amount": 414.18,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 9
+  },
+  {
+   "asin": "B0YLL1CR99",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 30,
+   "orderedRevenue": {
+    "amount": 1826.25,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 30
+  },
+  {
+   "asin": "B0Y9W86W0T",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 54,
+   "orderedRevenue": {
+    "amount": 415.72,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 53
+  },
+  {
+   "asin": "B0C12ESUK5",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 60,
+   "orderedRevenue": {
+    "amount": 465.43,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 58
+  },
+  {
+   "asin": "B0QHQ6VZ52",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 17,
+   "orderedRevenue": {
+    "amount": 686.2,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 15
+  },
+  {
+   "asin": "B0AXERBNHM",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 43,
+   "orderedRevenue": {
+    "amount": 1587.28,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 42
+  },
+  {
+   "asin": "B00LWTPVJ0",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 74,
+   "orderedRevenue": {
+    "amount": 378.35,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 72
+  },
+  {
+   "asin": "B0QKA2XJ1U",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 43,
+   "orderedRevenue": {
+    "amount": 8922.98,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 43
+  },
+  {
+   "asin": "B0PM5JGRQK",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 54,
+   "orderedRevenue": {
+    "amount": 515.55,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 52
+  },
+  {
+   "asin": "B0H3RL3HAG",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 124,
+   "orderedRevenue": {
+    "amount": 761.67,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 124
+  },
+  {
+   "asin": "B0U0FL8VU1",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 87,
+   "orderedRevenue": {
+    "amount": 593.44,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 86
+  },
+  {
+   "asin": "B0QHU0GL9Y",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 38,
+   "orderedRevenue": {
+    "amount": 289.43,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 36
+  },
+  {
+   "asin": "B0QNTM43D8",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 21,
+   "orderedRevenue": {
+    "amount": 620.88,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 19
+  },
+  {
+   "asin": "B0HE7VS23G",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 16,
+   "orderedRevenue": {
+    "amount": 761.72,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 15
+  },
+  {
+   "asin": "B0C0S1ZXS2",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 3,
+   "orderedRevenue": {
+    "amount": 45.74,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 3
+  },
+  {
+   "asin": "B0LUAKQVYR",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 48,
+   "orderedRevenue": {
+    "amount": 375.15,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 48
+  },
+  {
+   "asin": "B0QTEHMWHH",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 36,
+   "orderedRevenue": {
+    "amount": 278.41,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 36
+  },
+  {
+   "asin": "B0BVT4F8CG",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 33,
+   "orderedRevenue": {
+    "amount": 229.73,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 32
+  },
+  {
+   "asin": "B05935A1M7",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 47,
+   "orderedRevenue": {
+    "amount": 492.71,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 46
+  },
+  {
+   "asin": "B0QVT7G0JP",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 48,
+   "orderedRevenue": {
+    "amount": 196.0,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 48
+  },
+  {
+   "asin": "B04ZW9YA3L",
+   "startDate": "2026-05-18",
+   "endDate": "2026-05-24",
+   "orderedUnits": 127,
+   "orderedRevenue": {
+    "amount": 790.5,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 125
+  },
+  {
+   "asin": "B0353K2D55",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 10,
+   "orderedRevenue": {
+    "amount": 106.59,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 10
+  },
+  {
+   "asin": "B0FW1D38DA",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 9,
+   "orderedRevenue": {
+    "amount": 306.21,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 8
+  },
+  {
+   "asin": "B07D8G8KDQ",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 2,
+   "orderedRevenue": {
+    "amount": 10.53,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 2
+  },
+  {
+   "asin": "B0FEL6356H",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 52,
+   "orderedRevenue": {
+    "amount": 560.94,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 52
+  },
+  {
+   "asin": "B05JRWNA4G",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 38,
+   "orderedRevenue": {
+    "amount": 894.09,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 38
+  },
+  {
+   "asin": "B0874FSHPB",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 52,
+   "orderedRevenue": {
+    "amount": 425.27,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 52
+  },
+  {
+   "asin": "B0DBDX2QCN",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 41,
+   "orderedRevenue": {
+    "amount": 489.77,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 39
+  },
+  {
+   "asin": "B09T95A0ZU",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 44,
+   "orderedRevenue": {
+    "amount": 527.67,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 44
+  },
+  {
+   "asin": "B0J7R5UB94",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 32,
+   "orderedRevenue": {
+    "amount": 293.16,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 30
+  },
+  {
+   "asin": "B054LB58CS",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 20,
+   "orderedRevenue": {
+    "amount": 154.67,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 18
+  },
+  {
+   "asin": "B0TG75LXWF",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 30,
+   "orderedRevenue": {
+    "amount": 363.64,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 30
+  },
+  {
+   "asin": "B09MY2Y18G",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 44,
+   "orderedRevenue": {
+    "amount": 1535.13,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 44
+  },
+  {
+   "asin": "B0N9K2RQ89",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 11,
+   "orderedRevenue": {
+    "amount": 76.96,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 11
+  },
+  {
+   "asin": "B00GXJS64D",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 43,
+   "orderedRevenue": {
+    "amount": 275.2,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 43
+  },
+  {
+   "asin": "B0AFEYVHZ2",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 31,
+   "orderedRevenue": {
+    "amount": 1085.56,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 31
+  },
+  {
+   "asin": "B0QAC66U4V",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 6,
+   "orderedRevenue": {
+    "amount": 829.69,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 6
+  },
+  {
+   "asin": "B0JD26PXF7",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 48,
+   "orderedRevenue": {
+    "amount": 494.77,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 47
+  },
+  {
+   "asin": "B0SJYA12DQ",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 33,
+   "orderedRevenue": {
+    "amount": 243.24,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 32
+  },
+  {
+   "asin": "B01U2UAMA7",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 32,
+   "orderedRevenue": {
+    "amount": 378.52,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 32
+  },
+  {
+   "asin": "B0UEHZ0CPU",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 25,
+   "orderedRevenue": {
+    "amount": 1031.65,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 25
+  },
+  {
+   "asin": "B0CXH65CJY",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 80,
+   "orderedRevenue": {
+    "amount": 634.61,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 80
+  },
+  {
+   "asin": "B0D24WE92M",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 20,
+   "orderedRevenue": {
+    "amount": 613.08,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 18
+  },
+  {
+   "asin": "B0YML40LLP",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 32,
+   "orderedRevenue": {
+    "amount": 279.3,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 30
+  },
+  {
+   "asin": "B0XM31YHGA",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 6,
+   "orderedRevenue": {
+    "amount": 40.93,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 5
+  },
+  {
+   "asin": "B0F8TBJ4R3",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 42,
+   "orderedRevenue": {
+    "amount": 317.44,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 42
+  },
+  {
+   "asin": "B0USQ0K44C",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 34,
+   "orderedRevenue": {
+    "amount": 819.07,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 34
+  },
+  {
+   "asin": "B0DQQR0Y9D",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 3,
+   "orderedRevenue": {
+    "amount": 139.56,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 3
+  },
+  {
+   "asin": "B0UWHHQAMZ",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 46,
+   "orderedRevenue": {
+    "amount": 1596.3,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 46
+  },
+  {
+   "asin": "B0Y7EDDUKW",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 12,
+   "orderedRevenue": {
+    "amount": 74.83,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 12
+  },
+  {
+   "asin": "B0LZ8P0CZX",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 21,
+   "orderedRevenue": {
+    "amount": 762.41,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 19
+  },
+  {
+   "asin": "B04U61SJJX",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 65,
+   "orderedRevenue": {
+    "amount": 2603.19,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 65
+  },
+  {
+   "asin": "B0NAM158Q1",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 19,
+   "orderedRevenue": {
+    "amount": 781.38,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 19
+  },
+  {
+   "asin": "B0A7U01YNC",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 31,
+   "orderedRevenue": {
+    "amount": 275.65,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 31
+  },
+  {
+   "asin": "B01N14JCAU",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 22,
+   "orderedRevenue": {
+    "amount": 764.99,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 22
+  },
+  {
+   "asin": "B0RHS63FCT",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 12,
+   "orderedRevenue": {
+    "amount": 78.62,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 12
+  },
+  {
+   "asin": "B0WYHE6JWX",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 11,
+   "orderedRevenue": {
+    "amount": 45.17,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 9
+  },
+  {
+   "asin": "B02TXKCKKL",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 18,
+   "orderedRevenue": {
+    "amount": 745.52,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 18
+  },
+  {
+   "asin": "B0YLL1CR99",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 31,
+   "orderedRevenue": {
+    "amount": 1887.13,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 30
+  },
+  {
+   "asin": "B0Y9W86W0T",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 34,
+   "orderedRevenue": {
+    "amount": 261.75,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 32
+  },
+  {
+   "asin": "B0C12ESUK5",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 52,
+   "orderedRevenue": {
+    "amount": 403.37,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 50
+  },
+  {
+   "asin": "B0QHQ6VZ52",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 12,
+   "orderedRevenue": {
+    "amount": 484.38,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 10
+  },
+  {
+   "asin": "B0AXERBNHM",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 50,
+   "orderedRevenue": {
+    "amount": 1845.67,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 50
+  },
+  {
+   "asin": "B00LWTPVJ0",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 83,
+   "orderedRevenue": {
+    "amount": 424.37,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 81
+  },
+  {
+   "asin": "B0QKA2XJ1U",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 44,
+   "orderedRevenue": {
+    "amount": 9130.49,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 42
+  },
+  {
+   "asin": "B0PM5JGRQK",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 47,
+   "orderedRevenue": {
+    "amount": 448.72,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 47
+  },
+  {
+   "asin": "B0H3RL3HAG",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 99,
+   "orderedRevenue": {
+    "amount": 608.11,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 99
+  },
+  {
+   "asin": "B0U0FL8VU1",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 117,
+   "orderedRevenue": {
+    "amount": 798.07,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 116
+  },
+  {
+   "asin": "B0QHU0GL9Y",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 52,
+   "orderedRevenue": {
+    "amount": 396.07,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 51
+  },
+  {
+   "asin": "B0QNTM43D8",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 20,
+   "orderedRevenue": {
+    "amount": 591.32,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 20
+  },
+  {
+   "asin": "B0HE7VS23G",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 20,
+   "orderedRevenue": {
+    "amount": 952.15,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 19
+  },
+  {
+   "asin": "B0C0S1ZXS2",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 3,
+   "orderedRevenue": {
+    "amount": 45.74,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 3
+  },
+  {
+   "asin": "B0LUAKQVYR",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 29,
+   "orderedRevenue": {
+    "amount": 226.65,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 28
+  },
+  {
+   "asin": "B0QTEHMWHH",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 33,
+   "orderedRevenue": {
+    "amount": 255.21,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 33
+  },
+  {
+   "asin": "B0BVT4F8CG",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 32,
+   "orderedRevenue": {
+    "amount": 222.77,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 30
+  },
+  {
+   "asin": "B05935A1M7",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 58,
+   "orderedRevenue": {
+    "amount": 608.03,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 57
+  },
+  {
+   "asin": "B0QVT7G0JP",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 26,
+   "orderedRevenue": {
+    "amount": 106.17,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 24
+  },
+  {
+   "asin": "B04ZW9YA3L",
+   "startDate": "2026-05-25",
+   "endDate": "2026-05-31",
+   "orderedUnits": 153,
+   "orderedRevenue": {
+    "amount": 952.33,
+    "currencyCode": "EUR"
+   },
+   "shippedUnits": 152
+  }
+ ]
+}

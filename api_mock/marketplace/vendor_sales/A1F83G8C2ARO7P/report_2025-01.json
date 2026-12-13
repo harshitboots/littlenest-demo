@@ -1,0 +1,2341 @@
+{
+ "reportSpecification": {
+  "reportType": "VENDOR_SALES_REPORT",
+  "marketplaceIds": [
+   "A1F83G8C2ARO7P"
+  ],
+  "dataStartTime": "2025-01-01",
+  "reportOptions": {
+   "reportPeriod": "WEEK",
+   "distributorView": "MANUFACTURING"
+  }
+ },
+ "salesAggregate": [
+  {
+   "startDate": "2025-01"
+  }
+ ],
+ "salesByAsin": [
+  {
+   "asin": "B0353K2D55",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 16,
+   "orderedRevenue": {
+    "amount": 145.76,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 15
+  },
+  {
+   "asin": "B0FW1D38DA",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 8,
+   "orderedRevenue": {
+    "amount": 232.64,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 7
+  },
+  {
+   "asin": "B0FEL6356H",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 50,
+   "orderedRevenue": {
+    "amount": 461.0,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 50
+  },
+  {
+   "asin": "B05JRWNA4G",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 36,
+   "orderedRevenue": {
+    "amount": 723.96,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 35
+  },
+  {
+   "asin": "B0874FSHPB",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 56,
+   "orderedRevenue": {
+    "amount": 391.44,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 55
+  },
+  {
+   "asin": "B0DBDX2QCN",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 38,
+   "orderedRevenue": {
+    "amount": 387.98,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 38
+  },
+  {
+   "asin": "B09T95A0ZU",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 43,
+   "orderedRevenue": {
+    "amount": 440.75,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 42
+  },
+  {
+   "asin": "B0J7R5UB94",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 31,
+   "orderedRevenue": {
+    "amount": 242.73,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 31
+  },
+  {
+   "asin": "B0M58KXP9U",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 42,
+   "orderedRevenue": {
+    "amount": 204.12,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 42
+  },
+  {
+   "asin": "B09MY2Y18G",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 33,
+   "orderedRevenue": {
+    "amount": 984.06,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 33
+  },
+  {
+   "asin": "B0TG75LXWF",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 27,
+   "orderedRevenue": {
+    "amount": 279.72,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 25
+  },
+  {
+   "asin": "B0N9K2RQ89",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 11,
+   "orderedRevenue": {
+    "amount": 65.78,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 11
+  },
+  {
+   "asin": "B0PLEQ7Z6W",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 167,
+   "orderedRevenue": {
+    "amount": 1170.67,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 166
+  },
+  {
+   "asin": "B0QAC66U4V",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 4,
+   "orderedRevenue": {
+    "amount": 472.76,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 2
+  },
+  {
+   "asin": "B0JD26PXF7",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 41,
+   "orderedRevenue": {
+    "amount": 361.21,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 39
+  },
+  {
+   "asin": "B0AFEYVHZ2",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 28,
+   "orderedRevenue": {
+    "amount": 838.04,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 28
+  },
+  {
+   "asin": "B0UEHZ0CPU",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 25,
+   "orderedRevenue": {
+    "amount": 881.75,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 23
+  },
+  {
+   "asin": "B0CXH65CJY",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 74,
+   "orderedRevenue": {
+    "amount": 501.72,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 74
+  },
+  {
+   "asin": "B0D24WE92M",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 16,
+   "orderedRevenue": {
+    "amount": 419.2,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 14
+  },
+  {
+   "asin": "B0YML40LLP",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 34,
+   "orderedRevenue": {
+    "amount": 253.64,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 33
+  },
+  {
+   "asin": "B0XM31YHGA",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 1,
+   "orderedRevenue": {
+    "amount": 5.83,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 1
+  },
+  {
+   "asin": "B0F8TBJ4R3",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 25,
+   "orderedRevenue": {
+    "amount": 161.5,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 23
+  },
+  {
+   "asin": "B0USQ0K44C",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 25,
+   "orderedRevenue": {
+    "amount": 514.75,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 24
+  },
+  {
+   "asin": "B0UWHHQAMZ",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 43,
+   "orderedRevenue": {
+    "amount": 1275.38,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 41
+  },
+  {
+   "asin": "B0Y7EDDUKW",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 19,
+   "orderedRevenue": {
+    "amount": 101.27,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 19
+  },
+  {
+   "asin": "B0LZ8P0CZX",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 18,
+   "orderedRevenue": {
+    "amount": 558.54,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 17
+  },
+  {
+   "asin": "B0PFREXAPV",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 12,
+   "orderedRevenue": {
+    "amount": 356.28,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 10
+  },
+  {
+   "asin": "B0NAM158Q1",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 15,
+   "orderedRevenue": {
+    "amount": 527.25,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 13
+  },
+  {
+   "asin": "B0A7U01YNC",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 35,
+   "orderedRevenue": {
+    "amount": 266.0,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 34
+  },
+  {
+   "asin": "B01N14JCAU",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 23,
+   "orderedRevenue": {
+    "amount": 683.56,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 21
+  },
+  {
+   "asin": "B0RHS63FCT",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 27,
+   "orderedRevenue": {
+    "amount": 151.2,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 27
+  },
+  {
+   "asin": "B0WYHE6JWX",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 8,
+   "orderedRevenue": {
+    "amount": 28.08,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 6
+  },
+  {
+   "asin": "B02TXKCKKL",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 14,
+   "orderedRevenue": {
+    "amount": 495.6,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 14
+  },
+  {
+   "asin": "B0QVT7G0JP",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 33,
+   "orderedRevenue": {
+    "amount": 115.17,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 31
+  },
+  {
+   "asin": "B0C12ESUK5",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 51,
+   "orderedRevenue": {
+    "amount": 338.13,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 51
+  },
+  {
+   "asin": "B0H3M5ZKA8",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 2,
+   "orderedRevenue": {
+    "amount": 26.42,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 0
+  },
+  {
+   "asin": "B0KXDQR85J",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 82,
+   "orderedRevenue": {
+    "amount": 828.2,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 80
+  },
+  {
+   "asin": "B0QHQ6VZ52",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 12,
+   "orderedRevenue": {
+    "amount": 414.0,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 11
+  },
+  {
+   "asin": "B0AXERBNHM",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 47,
+   "orderedRevenue": {
+    "amount": 1482.85,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 47
+  },
+  {
+   "asin": "B00LWTPVJ0",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 77,
+   "orderedRevenue": {
+    "amount": 336.49,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 75
+  },
+  {
+   "asin": "B0JS4CQXGZ",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 199,
+   "orderedRevenue": {
+    "amount": 1152.21,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 199
+  },
+  {
+   "asin": "B0QKA2XJ1U",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 46,
+   "orderedRevenue": {
+    "amount": 8158.56,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 45
+  },
+  {
+   "asin": "B0H3RL3HAG",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 97,
+   "orderedRevenue": {
+    "amount": 509.25,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 96
+  },
+  {
+   "asin": "B0PM5JGRQK",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 35,
+   "orderedRevenue": {
+    "amount": 285.6,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 35
+  },
+  {
+   "asin": "B0U0FL8VU1",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 81,
+   "orderedRevenue": {
+    "amount": 472.23,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 80
+  },
+  {
+   "asin": "B0HE7VS23G",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 24,
+   "orderedRevenue": {
+    "amount": 976.56,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 24
+  },
+  {
+   "asin": "B0QNTM43D8",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 18,
+   "orderedRevenue": {
+    "amount": 454.86,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 17
+  },
+  {
+   "asin": "B0QHU0GL9Y",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 50,
+   "orderedRevenue": {
+    "amount": 325.5,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 50
+  },
+  {
+   "asin": "B0C0S1ZXS2",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 2,
+   "orderedRevenue": {
+    "amount": 26.06,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 2
+  },
+  {
+   "asin": "B0LUAKQVYR",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 47,
+   "orderedRevenue": {
+    "amount": 313.96,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 46
+  },
+  {
+   "asin": "B0X40Q08K3",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 11,
+   "orderedRevenue": {
+    "amount": 221.43,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 11
+  },
+  {
+   "asin": "B0BVT4F8CG",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 24,
+   "orderedRevenue": {
+    "amount": 142.8,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 24
+  },
+  {
+   "asin": "B04ZW9YA3L",
+   "startDate": "2025-01-06",
+   "endDate": "2025-01-12",
+   "orderedUnits": 131,
+   "orderedRevenue": {
+    "amount": 696.92,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 131
+  },
+  {
+   "asin": "B0353K2D55",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 14,
+   "orderedRevenue": {
+    "amount": 127.54,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 14
+  },
+  {
+   "asin": "B0FW1D38DA",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 9,
+   "orderedRevenue": {
+    "amount": 261.72,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 9
+  },
+  {
+   "asin": "B0FEL6356H",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 62,
+   "orderedRevenue": {
+    "amount": 571.64,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 61
+  },
+  {
+   "asin": "B05JRWNA4G",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 39,
+   "orderedRevenue": {
+    "amount": 784.29,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 39
+  },
+  {
+   "asin": "B0874FSHPB",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 58,
+   "orderedRevenue": {
+    "amount": 405.42,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 58
+  },
+  {
+   "asin": "B0DBDX2QCN",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 36,
+   "orderedRevenue": {
+    "amount": 367.56,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 36
+  },
+  {
+   "asin": "B09T95A0ZU",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 36,
+   "orderedRevenue": {
+    "amount": 369.0,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 34
+  },
+  {
+   "asin": "B0J7R5UB94",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 21,
+   "orderedRevenue": {
+    "amount": 164.43,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 20
+  },
+  {
+   "asin": "B0M58KXP9U",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 33,
+   "orderedRevenue": {
+    "amount": 160.38,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 32
+  },
+  {
+   "asin": "B09MY2Y18G",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 35,
+   "orderedRevenue": {
+    "amount": 1043.7,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 35
+  },
+  {
+   "asin": "B0TG75LXWF",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 32,
+   "orderedRevenue": {
+    "amount": 331.52,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 31
+  },
+  {
+   "asin": "B0N9K2RQ89",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 7,
+   "orderedRevenue": {
+    "amount": 41.86,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 7
+  },
+  {
+   "asin": "B0PLEQ7Z6W",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 170,
+   "orderedRevenue": {
+    "amount": 1191.7,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 168
+  },
+  {
+   "asin": "B0QAC66U4V",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 4,
+   "orderedRevenue": {
+    "amount": 472.76,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 2
+  },
+  {
+   "asin": "B0JD26PXF7",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 39,
+   "orderedRevenue": {
+    "amount": 343.59,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 37
+  },
+  {
+   "asin": "B0AFEYVHZ2",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 34,
+   "orderedRevenue": {
+    "amount": 1017.62,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 33
+  },
+  {
+   "asin": "B0UEHZ0CPU",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 19,
+   "orderedRevenue": {
+    "amount": 670.13,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 17
+  },
+  {
+   "asin": "B0CXH65CJY",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 81,
+   "orderedRevenue": {
+    "amount": 549.18,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 80
+  },
+  {
+   "asin": "B0D24WE92M",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 21,
+   "orderedRevenue": {
+    "amount": 550.2,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 19
+  },
+  {
+   "asin": "B0YML40LLP",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 39,
+   "orderedRevenue": {
+    "amount": 290.94,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 39
+  },
+  {
+   "asin": "B0XM31YHGA",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 6,
+   "orderedRevenue": {
+    "amount": 34.98,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 4
+  },
+  {
+   "asin": "B0F8TBJ4R3",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 32,
+   "orderedRevenue": {
+    "amount": 206.72,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 30
+  },
+  {
+   "asin": "B0USQ0K44C",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 35,
+   "orderedRevenue": {
+    "amount": 720.65,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 35
+  },
+  {
+   "asin": "B0UWHHQAMZ",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 33,
+   "orderedRevenue": {
+    "amount": 978.78,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 31
+  },
+  {
+   "asin": "B0Y7EDDUKW",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 19,
+   "orderedRevenue": {
+    "amount": 101.27,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 18
+  },
+  {
+   "asin": "B0LZ8P0CZX",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 13,
+   "orderedRevenue": {
+    "amount": 403.39,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 12
+  },
+  {
+   "asin": "B0PFREXAPV",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 10,
+   "orderedRevenue": {
+    "amount": 296.9,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 9
+  },
+  {
+   "asin": "B0NAM158Q1",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 10,
+   "orderedRevenue": {
+    "amount": 351.5,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 9
+  },
+  {
+   "asin": "B0A7U01YNC",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 23,
+   "orderedRevenue": {
+    "amount": 174.8,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 23
+  },
+  {
+   "asin": "B01N14JCAU",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 38,
+   "orderedRevenue": {
+    "amount": 1129.36,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 38
+  },
+  {
+   "asin": "B0RHS63FCT",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 18,
+   "orderedRevenue": {
+    "amount": 100.8,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 17
+  },
+  {
+   "asin": "B0WYHE6JWX",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 12,
+   "orderedRevenue": {
+    "amount": 42.12,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 10
+  },
+  {
+   "asin": "B02TXKCKKL",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 15,
+   "orderedRevenue": {
+    "amount": 531.0,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 14
+  },
+  {
+   "asin": "B0QVT7G0JP",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 37,
+   "orderedRevenue": {
+    "amount": 129.13,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 35
+  },
+  {
+   "asin": "B0C12ESUK5",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 58,
+   "orderedRevenue": {
+    "amount": 384.54,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 56
+  },
+  {
+   "asin": "B0KXDQR85J",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 68,
+   "orderedRevenue": {
+    "amount": 686.8,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 67
+  },
+  {
+   "asin": "B0QHQ6VZ52",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 8,
+   "orderedRevenue": {
+    "amount": 276.0,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 6
+  },
+  {
+   "asin": "B0AXERBNHM",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 40,
+   "orderedRevenue": {
+    "amount": 1262.0,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 40
+  },
+  {
+   "asin": "B00LWTPVJ0",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 61,
+   "orderedRevenue": {
+    "amount": 266.57,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 60
+  },
+  {
+   "asin": "B0JS4CQXGZ",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 235,
+   "orderedRevenue": {
+    "amount": 1360.65,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 233
+  },
+  {
+   "asin": "B0QKA2XJ1U",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 31,
+   "orderedRevenue": {
+    "amount": 5498.16,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 29
+  },
+  {
+   "asin": "B0H3RL3HAG",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 96,
+   "orderedRevenue": {
+    "amount": 504.0,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 95
+  },
+  {
+   "asin": "B0PM5JGRQK",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 51,
+   "orderedRevenue": {
+    "amount": 416.16,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 51
+  },
+  {
+   "asin": "B0U0FL8VU1",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 93,
+   "orderedRevenue": {
+    "amount": 542.19,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 91
+  },
+  {
+   "asin": "B0HE7VS23G",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 13,
+   "orderedRevenue": {
+    "amount": 528.97,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 11
+  },
+  {
+   "asin": "B0QNTM43D8",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 22,
+   "orderedRevenue": {
+    "amount": 555.94,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 22
+  },
+  {
+   "asin": "B0QHU0GL9Y",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 46,
+   "orderedRevenue": {
+    "amount": 299.46,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 45
+  },
+  {
+   "asin": "B0C0S1ZXS2",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 5,
+   "orderedRevenue": {
+    "amount": 65.15,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 3
+  },
+  {
+   "asin": "B0LUAKQVYR",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 53,
+   "orderedRevenue": {
+    "amount": 354.04,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 53
+  },
+  {
+   "asin": "B0X40Q08K3",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 15,
+   "orderedRevenue": {
+    "amount": 301.95,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 14
+  },
+  {
+   "asin": "B0BVT4F8CG",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 31,
+   "orderedRevenue": {
+    "amount": 184.45,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 29
+  },
+  {
+   "asin": "B04ZW9YA3L",
+   "startDate": "2025-01-13",
+   "endDate": "2025-01-19",
+   "orderedUnits": 133,
+   "orderedRevenue": {
+    "amount": 707.56,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 133
+  },
+  {
+   "asin": "B0353K2D55",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 14,
+   "orderedRevenue": {
+    "amount": 127.54,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 13
+  },
+  {
+   "asin": "B0FW1D38DA",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 8,
+   "orderedRevenue": {
+    "amount": 232.64,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 7
+  },
+  {
+   "asin": "B0FEL6356H",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 67,
+   "orderedRevenue": {
+    "amount": 617.74,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 65
+  },
+  {
+   "asin": "B05JRWNA4G",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 36,
+   "orderedRevenue": {
+    "amount": 723.96,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 36
+  },
+  {
+   "asin": "B0874FSHPB",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 64,
+   "orderedRevenue": {
+    "amount": 447.36,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 63
+  },
+  {
+   "asin": "B0DBDX2QCN",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 42,
+   "orderedRevenue": {
+    "amount": 428.82,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 41
+  },
+  {
+   "asin": "B09T95A0ZU",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 43,
+   "orderedRevenue": {
+    "amount": 440.75,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 42
+  },
+  {
+   "asin": "B0J7R5UB94",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 30,
+   "orderedRevenue": {
+    "amount": 234.9,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 28
+  },
+  {
+   "asin": "B0M58KXP9U",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 43,
+   "orderedRevenue": {
+    "amount": 208.98,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 41
+  },
+  {
+   "asin": "B09MY2Y18G",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 48,
+   "orderedRevenue": {
+    "amount": 1431.36,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 48
+  },
+  {
+   "asin": "B0TG75LXWF",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 28,
+   "orderedRevenue": {
+    "amount": 290.08,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 26
+  },
+  {
+   "asin": "B0N9K2RQ89",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 7,
+   "orderedRevenue": {
+    "amount": 41.86,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 6
+  },
+  {
+   "asin": "B0PLEQ7Z6W",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 162,
+   "orderedRevenue": {
+    "amount": 1135.62,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 160
+  },
+  {
+   "asin": "B0QAC66U4V",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 5,
+   "orderedRevenue": {
+    "amount": 590.95,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 4
+  },
+  {
+   "asin": "B0JD26PXF7",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 39,
+   "orderedRevenue": {
+    "amount": 343.59,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 39
+  },
+  {
+   "asin": "B0AFEYVHZ2",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 39,
+   "orderedRevenue": {
+    "amount": 1167.27,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 39
+  },
+  {
+   "asin": "B0UEHZ0CPU",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 28,
+   "orderedRevenue": {
+    "amount": 987.56,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 27
+  },
+  {
+   "asin": "B0CXH65CJY",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 75,
+   "orderedRevenue": {
+    "amount": 508.5,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 73
+  },
+  {
+   "asin": "B0D24WE92M",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 22,
+   "orderedRevenue": {
+    "amount": 576.4,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 21
+  },
+  {
+   "asin": "B0YML40LLP",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 32,
+   "orderedRevenue": {
+    "amount": 238.72,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 32
+  },
+  {
+   "asin": "B0XM31YHGA",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 8,
+   "orderedRevenue": {
+    "amount": 46.64,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 6
+  },
+  {
+   "asin": "B0F8TBJ4R3",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 35,
+   "orderedRevenue": {
+    "amount": 226.1,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 34
+  },
+  {
+   "asin": "B0USQ0K44C",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 37,
+   "orderedRevenue": {
+    "amount": 761.83,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 37
+  },
+  {
+   "asin": "B0UWHHQAMZ",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 46,
+   "orderedRevenue": {
+    "amount": 1364.36,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 44
+  },
+  {
+   "asin": "B0Y7EDDUKW",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 23,
+   "orderedRevenue": {
+    "amount": 122.59,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 23
+  },
+  {
+   "asin": "B0LZ8P0CZX",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 19,
+   "orderedRevenue": {
+    "amount": 589.57,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 19
+  },
+  {
+   "asin": "B0PFREXAPV",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 10,
+   "orderedRevenue": {
+    "amount": 296.9,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 9
+  },
+  {
+   "asin": "B0NAM158Q1",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 8,
+   "orderedRevenue": {
+    "amount": 281.2,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 6
+  },
+  {
+   "asin": "B0A7U01YNC",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 35,
+   "orderedRevenue": {
+    "amount": 266.0,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 35
+  },
+  {
+   "asin": "B01N14JCAU",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 20,
+   "orderedRevenue": {
+    "amount": 594.4,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 18
+  },
+  {
+   "asin": "B0RHS63FCT",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 14,
+   "orderedRevenue": {
+    "amount": 78.4,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 12
+  },
+  {
+   "asin": "B0WYHE6JWX",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 12,
+   "orderedRevenue": {
+    "amount": 42.12,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 11
+  },
+  {
+   "asin": "B02TXKCKKL",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 11,
+   "orderedRevenue": {
+    "amount": 389.4,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 10
+  },
+  {
+   "asin": "B0QVT7G0JP",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 28,
+   "orderedRevenue": {
+    "amount": 97.72,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 27
+  },
+  {
+   "asin": "B0C12ESUK5",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 64,
+   "orderedRevenue": {
+    "amount": 424.32,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 64
+  },
+  {
+   "asin": "B0H3M5ZKA8",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 1,
+   "orderedRevenue": {
+    "amount": 13.21,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 0
+  },
+  {
+   "asin": "B0KXDQR85J",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 77,
+   "orderedRevenue": {
+    "amount": 777.7,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 77
+  },
+  {
+   "asin": "B0QHQ6VZ52",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 12,
+   "orderedRevenue": {
+    "amount": 414.0,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 10
+  },
+  {
+   "asin": "B0AXERBNHM",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 34,
+   "orderedRevenue": {
+    "amount": 1072.7,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 34
+  },
+  {
+   "asin": "B00LWTPVJ0",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 79,
+   "orderedRevenue": {
+    "amount": 345.23,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 79
+  },
+  {
+   "asin": "B0JS4CQXGZ",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 199,
+   "orderedRevenue": {
+    "amount": 1152.21,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 197
+  },
+  {
+   "asin": "B0QKA2XJ1U",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 46,
+   "orderedRevenue": {
+    "amount": 8158.56,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 45
+  },
+  {
+   "asin": "B0H3RL3HAG",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 92,
+   "orderedRevenue": {
+    "amount": 483.0,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 90
+  },
+  {
+   "asin": "B0PM5JGRQK",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 47,
+   "orderedRevenue": {
+    "amount": 383.52,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 47
+  },
+  {
+   "asin": "B0U0FL8VU1",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 99,
+   "orderedRevenue": {
+    "amount": 577.17,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 99
+  },
+  {
+   "asin": "B0HE7VS23G",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 17,
+   "orderedRevenue": {
+    "amount": 691.73,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 17
+  },
+  {
+   "asin": "B0QNTM43D8",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 20,
+   "orderedRevenue": {
+    "amount": 505.4,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 20
+  },
+  {
+   "asin": "B0QHU0GL9Y",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 51,
+   "orderedRevenue": {
+    "amount": 332.01,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 50
+  },
+  {
+   "asin": "B0C0S1ZXS2",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 4,
+   "orderedRevenue": {
+    "amount": 52.12,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 3
+  },
+  {
+   "asin": "B0LUAKQVYR",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 47,
+   "orderedRevenue": {
+    "amount": 313.96,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 45
+  },
+  {
+   "asin": "B0X40Q08K3",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 15,
+   "orderedRevenue": {
+    "amount": 301.95,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 13
+  },
+  {
+   "asin": "B0BVT4F8CG",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 33,
+   "orderedRevenue": {
+    "amount": 196.35,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 32
+  },
+  {
+   "asin": "B04ZW9YA3L",
+   "startDate": "2025-01-20",
+   "endDate": "2025-01-26",
+   "orderedUnits": 154,
+   "orderedRevenue": {
+    "amount": 819.28,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 153
+  },
+  {
+   "asin": "B0353K2D55",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 22,
+   "orderedRevenue": {
+    "amount": 200.42,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 20
+  },
+  {
+   "asin": "B0FW1D38DA",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 3,
+   "orderedRevenue": {
+    "amount": 87.24,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 1
+  },
+  {
+   "asin": "B0FEL6356H",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 55,
+   "orderedRevenue": {
+    "amount": 507.1,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 55
+  },
+  {
+   "asin": "B05JRWNA4G",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 34,
+   "orderedRevenue": {
+    "amount": 683.74,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 32
+  },
+  {
+   "asin": "B0874FSHPB",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 69,
+   "orderedRevenue": {
+    "amount": 482.31,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 67
+  },
+  {
+   "asin": "B0DBDX2QCN",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 46,
+   "orderedRevenue": {
+    "amount": 469.66,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 44
+  },
+  {
+   "asin": "B09T95A0ZU",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 45,
+   "orderedRevenue": {
+    "amount": 461.25,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 44
+  },
+  {
+   "asin": "B0J7R5UB94",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 21,
+   "orderedRevenue": {
+    "amount": 164.43,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 19
+  },
+  {
+   "asin": "B0M58KXP9U",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 42,
+   "orderedRevenue": {
+    "amount": 204.12,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 42
+  },
+  {
+   "asin": "B09MY2Y18G",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 59,
+   "orderedRevenue": {
+    "amount": 1759.38,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 57
+  },
+  {
+   "asin": "B0TG75LXWF",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 31,
+   "orderedRevenue": {
+    "amount": 321.16,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 30
+  },
+  {
+   "asin": "B0N9K2RQ89",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 16,
+   "orderedRevenue": {
+    "amount": 95.68,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 15
+  },
+  {
+   "asin": "B0PLEQ7Z6W",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 174,
+   "orderedRevenue": {
+    "amount": 1219.74,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 174
+  },
+  {
+   "asin": "B0QAC66U4V",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 4,
+   "orderedRevenue": {
+    "amount": 472.76,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 2
+  },
+  {
+   "asin": "B0JD26PXF7",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 43,
+   "orderedRevenue": {
+    "amount": 378.83,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 41
+  },
+  {
+   "asin": "B0AFEYVHZ2",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 49,
+   "orderedRevenue": {
+    "amount": 1466.57,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 47
+  },
+  {
+   "asin": "B0UEHZ0CPU",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 27,
+   "orderedRevenue": {
+    "amount": 952.29,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 26
+  },
+  {
+   "asin": "B0CXH65CJY",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 71,
+   "orderedRevenue": {
+    "amount": 481.38,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 69
+  },
+  {
+   "asin": "B0D24WE92M",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 21,
+   "orderedRevenue": {
+    "amount": 550.2,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 19
+  },
+  {
+   "asin": "B0YML40LLP",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 43,
+   "orderedRevenue": {
+    "amount": 320.78,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 42
+  },
+  {
+   "asin": "B0XM31YHGA",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 10,
+   "orderedRevenue": {
+    "amount": 58.3,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 8
+  },
+  {
+   "asin": "B0F8TBJ4R3",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 37,
+   "orderedRevenue": {
+    "amount": 239.02,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 35
+  },
+  {
+   "asin": "B0USQ0K44C",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 25,
+   "orderedRevenue": {
+    "amount": 514.75,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 25
+  },
+  {
+   "asin": "B0UWHHQAMZ",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 43,
+   "orderedRevenue": {
+    "amount": 1275.38,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 41
+  },
+  {
+   "asin": "B0Y7EDDUKW",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 24,
+   "orderedRevenue": {
+    "amount": 127.92,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 22
+  },
+  {
+   "asin": "B0LZ8P0CZX",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 14,
+   "orderedRevenue": {
+    "amount": 434.42,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 13
+  },
+  {
+   "asin": "B0PFREXAPV",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 11,
+   "orderedRevenue": {
+    "amount": 326.59,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 10
+  },
+  {
+   "asin": "B0NAM158Q1",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 11,
+   "orderedRevenue": {
+    "amount": 386.65,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 11
+  },
+  {
+   "asin": "B0A7U01YNC",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 40,
+   "orderedRevenue": {
+    "amount": 304.0,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 39
+  },
+  {
+   "asin": "B01N14JCAU",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 27,
+   "orderedRevenue": {
+    "amount": 802.44,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 25
+  },
+  {
+   "asin": "B0RHS63FCT",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 14,
+   "orderedRevenue": {
+    "amount": 78.4,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 12
+  },
+  {
+   "asin": "B0WYHE6JWX",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 14,
+   "orderedRevenue": {
+    "amount": 49.14,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 12
+  },
+  {
+   "asin": "B02TXKCKKL",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 16,
+   "orderedRevenue": {
+    "amount": 566.4,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 14
+  },
+  {
+   "asin": "B0QVT7G0JP",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 37,
+   "orderedRevenue": {
+    "amount": 129.13,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 36
+  },
+  {
+   "asin": "B0C12ESUK5",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 58,
+   "orderedRevenue": {
+    "amount": 384.54,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 56
+  },
+  {
+   "asin": "B0H3M5ZKA8",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 8,
+   "orderedRevenue": {
+    "amount": 105.68,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 6
+  },
+  {
+   "asin": "B0KXDQR85J",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 66,
+   "orderedRevenue": {
+    "amount": 666.6,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 64
+  },
+  {
+   "asin": "B0QHQ6VZ52",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 7,
+   "orderedRevenue": {
+    "amount": 241.5,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 6
+  },
+  {
+   "asin": "B0AXERBNHM",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 52,
+   "orderedRevenue": {
+    "amount": 1640.6,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 51
+  },
+  {
+   "asin": "B00LWTPVJ0",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 74,
+   "orderedRevenue": {
+    "amount": 323.38,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 74
+  },
+  {
+   "asin": "B0JS4CQXGZ",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 228,
+   "orderedRevenue": {
+    "amount": 1320.12,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 226
+  },
+  {
+   "asin": "B0QKA2XJ1U",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 48,
+   "orderedRevenue": {
+    "amount": 8513.28,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 48
+  },
+  {
+   "asin": "B0H3RL3HAG",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 114,
+   "orderedRevenue": {
+    "amount": 598.5,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 112
+  },
+  {
+   "asin": "B0PM5JGRQK",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 34,
+   "orderedRevenue": {
+    "amount": 277.44,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 32
+  },
+  {
+   "asin": "B0U0FL8VU1",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 97,
+   "orderedRevenue": {
+    "amount": 565.51,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 95
+  },
+  {
+   "asin": "B0HE7VS23G",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 25,
+   "orderedRevenue": {
+    "amount": 1017.25,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 25
+  },
+  {
+   "asin": "B0QNTM43D8",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 27,
+   "orderedRevenue": {
+    "amount": 682.29,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 26
+  },
+  {
+   "asin": "B0QHU0GL9Y",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 46,
+   "orderedRevenue": {
+    "amount": 299.46,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 44
+  },
+  {
+   "asin": "B0C0S1ZXS2",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 4,
+   "orderedRevenue": {
+    "amount": 52.12,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 2
+  },
+  {
+   "asin": "B0LUAKQVYR",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 48,
+   "orderedRevenue": {
+    "amount": 320.64,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 47
+  },
+  {
+   "asin": "B0X40Q08K3",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 8,
+   "orderedRevenue": {
+    "amount": 161.04,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 7
+  },
+  {
+   "asin": "B0BVT4F8CG",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 18,
+   "orderedRevenue": {
+    "amount": 107.1,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 17
+  },
+  {
+   "asin": "B04ZW9YA3L",
+   "startDate": "2025-01-27",
+   "endDate": "2025-02-02",
+   "orderedUnits": 132,
+   "orderedRevenue": {
+    "amount": 702.24,
+    "currencyCode": "GBP"
+   },
+   "shippedUnits": 130
+  }
+ ]
+}
