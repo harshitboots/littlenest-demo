@@ -178,9 +178,9 @@ def render_scan(location):
 
 ONBOARD_STEPS = [("Register", "guardrails", "&#128221;"), ("Build pipeline", "from approved pattern", "&#9881;"),
                  ("Schedule", "own trigger", "&#9200;"), ("Assign owner", "accountability", "&#128100;"),
-                 ("First load", "run & verify", "&#9654;"), ("Data landed", "bronze landing", "&#128230;")]
+                 ("First load", "landed natively", "&#9654;"), ("Raw table ready", "typed Delta", "&#128230;")]
 PROGRESS_DONE = {None: 0, "": 0, "registering": 0, "registered": 1, "pipeline_created": 2,
-                 "scheduled": 3, "owned": 4, "loaded": 6}
+                 "scheduled": 3, "owned": 4, "landed": 5, "loaded": 6}
 
 def flow_html(done):
     out = ['<div class="flow">']
@@ -222,12 +222,12 @@ def done_html(res, proposal):
     return f"""
     <div class="done-card">
       <h2>&#127881; {html.escape(str(res.get('pipeline')))} is live</h2>
-      <div>Onboarded from an approved pattern, scheduled, owned by <b>{html.escape(proposal['owner'])}</b>, first load verified.</div>
+      <div>Onboarded from an approved pattern, scheduled, owned by <b>{html.escape(proposal['owner'])}</b>. Landed and available as a typed Delta table, ready to query.</div>
       <div class="grid">
         <div class="m"><b>{res.get('rows', 0):,}</b><span>records landed</span></div>
+        <div class="m"><b>{res.get('raw_rows', 0):,}</b><span>rows in {html.escape(str(res.get('raw_table') or 'raw'))}</span></div>
         <div class="m"><b>{res.get('first_run')}</b><span>first run</span></div>
         <div class="m"><b>{proposal['frequency_minutes']} min</b><span>schedule</span></div>
-        <div class="m"><b>#{res.get('source_id')}</b><span>source id</span></div>
       </div>
       {f'<div style="margin-top:14px"><a href="{link}" target="_blank">Open the pipeline in Fabric &rarr;</a></div>' if link else ''}
     </div>"""
