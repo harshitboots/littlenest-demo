@@ -1,0 +1,1751 @@
+{
+ "prices": [
+  {
+   "matnr": "000000000000100238",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 5.24,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100238",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 5.45,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100238",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 5.33,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100238",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 5.54,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100245",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 4.49,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100245",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 4.67,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100245",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 5.24,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100245",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 5.45,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100245",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 5.33,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100245",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 5.54,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100252",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 7.49,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100252",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 7.79,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100252",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 8.75,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100252",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 9.1,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100252",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 8.9,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100252",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 9.26,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100259",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 7.49,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100259",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 7.79,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100259",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 8.75,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100259",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 9.1,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100259",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 8.9,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100259",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 9.26,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100266",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 6.99,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100266",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 7.27,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100266",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 8.17,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100266",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 8.5,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100266",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 8.31,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100266",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 8.64,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100273",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 6.99,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100273",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 7.27,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100273",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 8.17,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100273",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 8.5,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100273",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 8.31,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100273",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 8.64,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100280",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 5.99,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100280",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 6.23,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100280",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 7.0,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100280",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 7.28,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100280",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 7.12,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100280",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 7.4,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100287",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 5.99,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100287",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 6.23,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100287",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 7.0,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100287",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 7.28,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100287",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 7.12,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100287",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 7.4,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100294",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 5.99,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100294",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 6.23,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100294",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 7.0,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100294",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 7.28,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100294",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 7.12,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100294",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 7.4,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100301",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 5.99,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100301",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 6.23,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100301",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 7.0,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100301",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 7.28,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100301",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 7.12,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100301",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 7.4,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100308",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 6.49,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100308",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 6.75,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100308",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 7.58,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100308",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 7.88,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100308",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 7.71,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100308",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 8.02,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100315",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 6.49,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100315",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 6.75,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100315",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 7.58,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100315",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 7.88,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100315",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 7.71,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100315",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 8.02,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100322",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 34.99,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100322",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 36.39,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100322",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 40.93,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100322",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 42.57,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100322",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 41.63,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100322",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 43.3,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100329",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 34.99,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100329",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 36.39,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100329",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 40.93,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100329",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 42.57,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100329",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 41.63,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100329",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 43.3,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100336",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 34.99,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100336",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 36.39,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100336",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 40.93,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100336",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 42.57,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100336",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 41.63,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100336",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 43.3,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100343",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 34.99,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100343",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 36.39,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100343",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 40.93,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100343",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 42.57,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100343",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 41.63,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100343",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 43.3,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100350",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 34.99,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100350",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 36.39,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100350",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 40.93,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100350",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 42.57,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100350",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 41.63,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100350",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 43.3,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100357",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 29.99,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100357",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 31.19,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100357",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 35.08,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100357",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 36.48,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100357",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 35.68,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100357",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 37.11,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100364",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 29.99,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100364",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 31.19,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100364",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 35.08,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100364",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 36.48,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100364",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 35.68,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100364",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 37.11,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100371",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 29.99,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100371",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 31.19,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100371",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 35.08,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100371",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 36.48,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100371",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 35.68,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100371",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 37.11,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100378",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 29.99,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100378",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 31.19,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100378",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 35.08,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100378",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 36.48,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100378",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 35.68,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100378",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 37.11,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100385",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 29.99,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100385",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 31.19,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100385",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 35.08,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100385",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 36.48,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100385",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 35.68,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100385",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 37.11,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100392",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 29.99,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100392",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 31.19,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100392",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 35.08,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100392",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 36.48,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100392",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 35.68,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100392",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 37.11,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100399",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 29.99,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100399",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 31.19,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100399",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 35.08,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100399",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 36.48,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100399",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 35.68,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100399",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 37.11,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100406",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 29.99,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100406",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 31.19,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100406",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 35.08,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100406",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 36.48,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100406",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 35.68,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100406",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 37.11,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100413",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 24.99,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100413",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 25.99,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100413",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 29.23,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100413",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 30.4,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100413",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 29.73,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100413",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 30.92,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100420",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 24.99,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100420",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 25.99,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100420",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 29.23,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100420",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 30.4,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100420",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 29.73,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100420",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 30.92,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100427",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 19.99,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100427",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 20.79,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100427",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 23.38,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100427",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 24.32,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100427",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 23.78,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100427",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 24.73,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100434",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 19.99,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100434",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 20.79,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100434",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 23.38,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100434",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 24.32,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100434",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 23.78,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100434",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 24.73,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100441",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 19.99,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100441",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 20.79,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100441",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 23.38,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100441",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 24.32,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100441",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 23.78,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100441",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 24.73,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100448",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 12.99,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100448",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 13.51,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100448",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 15.19,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100448",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 15.8,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100448",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 15.45,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100448",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 16.07,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100455",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 12.99,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100455",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 13.51,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100455",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 15.19,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100455",
+   "price_list": "IE_RRP",
+   "currency": "EUR",
+   "list_price": 15.8,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100455",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 15.45,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100455",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 16.07,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100007",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 12.36,
+   "valid_from": "2026-04-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-11-28T10:30:00Z"
+  },
+  {
+   "matnr": "000000000000100049",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": 11.88,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100112",
+   "price_list": "UK_RRP",
+   "currency": "GBP",
+   "list_price": 5.99,
+   "valid_from": "2025-04-01",
+   "valid_to": "2026-03-31",
+   "updated_at": "2025-03-20T09:15:00Z"
+  },
+  {
+   "matnr": "000000000000100014",
+   "price_list": "DE_RRP",
+   "currency": "EUR",
+   "list_price": -4.99,
+   "valid_from": "2026-12-01",
+   "valid_to": "2027-03-31",
+   "updated_at": "2026-12-01T07:00:00Z"
+  }
+ ],
+ "next_page": null
+}
